@@ -1,0 +1,34 @@
+{
+  "results": [
+    {
+      "budget_usd": 135000.0,
+      "status": "infeasible",
+      "message": "No feasible plan with the 50% per-equipment coverage floor and minimum quantities: minimum equipment costs $155,800.00, above the $135,000.00 budget. Reduce the coverage floor or minimum quantities, raise applicable maximum quantities, or increase resources."
+    },
+    {
+      "budget_usd": 180000.0,
+      "spent_usd": 179000.0,
+      "coverage_pct": 71.55555555555554,
+      "weighted_coverage_pct": 71.55555555555554,
+      "status": "optimal",
+      "optimality_gap": 0.0
+    },
+    {
+      "budget_usd": 225000.0,
+      "spent_usd": 211600.0,
+      "coverage_pct": 82.66666666666667,
+      "weighted_coverage_pct": 82.66666666666667,
+      "status": "optimal",
+      "optimality_gap": 0.0
+    },
+    {
+      "budget_usd": 270000.0,
+      "spent_usd": 211600.0,
+      "coverage_pct": 82.66666666666667,
+      "weighted_coverage_pct": 82.66666666666667,
+      "status": "optimal",
+      "optimality_gap": 0.0
+    }
+  ],
+  "held_fixed": "Demand, local cost factor, floor area, utilization, and equipment constraints."
+}

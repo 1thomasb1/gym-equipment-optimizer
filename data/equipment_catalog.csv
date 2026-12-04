@@ -1,0 +1,14 @@
+equipment_id,name,category,unit_cost_usd,space_sqft,stations_per_unit,min_units,max_units,cost_basis,space_basis,source_url
+treadmill,Treadmill,Cardio,6500,90,1,1,24,Illustrative planning assumption,Illustrative operating allowance,
+elliptical,Elliptical,Cardio,4500,70,1,1,16,Illustrative planning assumption,Illustrative operating allowance,
+bike,Stationary bike,Cardio,2200,45,1,1,16,Illustrative planning assumption,Illustrative operating allowance,
+rower,Rowing machine,Cardio,1500,36,1,1,12,Illustrative planning assumption,Concept2 RowErg use clearance only,https://www.concept2.com/ergs/rowerg
+stair_climber,Stair climber,Cardio,6500,75,1,1,16,Illustrative planning assumption,Illustrative operating allowance,
+dual_cable,Dual adjustable cable,Cables,8000,140,1,1,20,Illustrative planning assumption,Illustrative operating allowance; one simultaneous user,
+squat_rack,Squat rack + weights,Free weights,3500,120,1,1,20,Illustrative bundle including bar and plates,Illustrative operating allowance,
+bench_station,Adjustable bench + weights,Free weights,2800,85,1,1,24,Illustrative bundle including allocated dumbbells,Illustrative operating allowance,
+smith_machine,Smith machine,Strength machines,5500,100,1,1,12,Illustrative bundle including allocated plates,Illustrative operating allowance,
+leg_press,Leg press,Strength machines,5000,85,1,1,12,Illustrative bundle including allocated plates,Illustrative operating allowance,
+leg_curl_extension,Leg curl / extension combo,Strength machines,4200,70,1,1,12,Illustrative planning assumption,Illustrative operating allowance,
+chest_press,Chest press,Strength machines,4000,70,1,1,12,Illustrative planning assumption,Illustrative operating allowance,
+pulldown_row,Lat pulldown / row combo,Strength machines,4800,80,1,1,16,Illustrative planning assumption,Illustrative operating allowance,

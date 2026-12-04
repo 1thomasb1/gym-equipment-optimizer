@@ -1,0 +1,14 @@
+region,equipment_id,minutes_per_visit,priority
+YOUR_REGION_ID,treadmill,8,1
+YOUR_REGION_ID,elliptical,3,1
+YOUR_REGION_ID,bike,3,1
+YOUR_REGION_ID,rower,1,1
+YOUR_REGION_ID,stair_climber,3,1
+YOUR_REGION_ID,dual_cable,5,1
+YOUR_REGION_ID,squat_rack,4,1
+YOUR_REGION_ID,bench_station,6,1
+YOUR_REGION_ID,smith_machine,2,1
+YOUR_REGION_ID,leg_press,3,1
+YOUR_REGION_ID,leg_curl_extension,2,1
+YOUR_REGION_ID,chest_press,2,1
+YOUR_REGION_ID,pulldown_row,3,1

@@ -1,0 +1,14 @@
+equipment_id,name,category,baseline_quantity,recommended_quantity,change_units,demand_minutes,baseline_coverage_pct,recommended_coverage_pct,recommended_cost_usd,recommended_space_sqft
+treadmill,Treadmill,Cardio,8,2,-6,180.0,100.0,53.3333333333,13000.0,180.0
+elliptical,Elliptical,Cardio,5,1,-4,48.0,100.0,100.0,4500.0,70.0
+bike,Stationary bike,Cardio,4,2,-2,60.0,100.0,100.0,4400.0,90.0
+rower,Rowing machine,Cardio,2,1,-1,48.0,100.0,100.0,1500.0,36.0
+stair_climber,Stair climber,Cardio,4,2,-2,120.0,100.0,80.0,13000.0,150.0
+dual_cable,Dual adjustable cable,Cables,2,4,2,360.0,26.6666666667,53.3333333333,32000.0,560.0
+squat_rack,Squat rack + weights,Free weights,2,6,4,360.0,26.6666666667,80.0,21000.0,720.0
+bench_station,Adjustable bench + weights,Free weights,3,10,7,480.0,30.0,100.0,28000.0,850.0
+smith_machine,Smith machine,Strength machines,1,2,1,180.0,26.6666666667,53.3333333333,11000.0,200.0
+leg_press,Leg press,Strength machines,2,3,1,240.0,40.0,60.0,15000.0,255.0
+leg_curl_extension,Leg curl / extension combo,Strength machines,1,2,1,180.0,26.6666666667,53.3333333333,8400.0,140.0
+chest_press,Chest press,Strength machines,1,2,1,120.0,40.0,80.0,8000.0,140.0
+pulldown_row,Lat pulldown / row combo,Strength machines,2,4,2,324.0,29.6296296296,59.2592592593,19200.0,320.0

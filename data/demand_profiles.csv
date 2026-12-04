@@ -1,0 +1,40 @@
+region,equipment_id,minutes_per_visit,priority
+Demo: strength focus,treadmill,3,1
+Demo: strength focus,elliptical,0.8,1
+Demo: strength focus,bike,1,1
+Demo: strength focus,rower,0.8,1
+Demo: strength focus,stair_climber,2,1
+Demo: strength focus,dual_cable,6,1
+Demo: strength focus,squat_rack,6,1
+Demo: strength focus,bench_station,8,1
+Demo: strength focus,smith_machine,3,1
+Demo: strength focus,leg_press,4,1
+Demo: strength focus,leg_curl_extension,3,1
+Demo: strength focus,chest_press,2,1
+Demo: strength focus,pulldown_row,5.4,1
+Demo: balanced,treadmill,8,1
+Demo: balanced,elliptical,3,1
+Demo: balanced,bike,3,1
+Demo: balanced,rower,1,1
+Demo: balanced,stair_climber,3,1
+Demo: balanced,dual_cable,5,1
+Demo: balanced,squat_rack,4,1
+Demo: balanced,bench_station,6,1
+Demo: balanced,smith_machine,2,1
+Demo: balanced,leg_press,3,1
+Demo: balanced,leg_curl_extension,2,1
+Demo: balanced,chest_press,2,1
+Demo: balanced,pulldown_row,3,1
+Demo: cardio focus,treadmill,14,1
+Demo: cardio focus,elliptical,7,1
+Demo: cardio focus,bike,5,1
+Demo: cardio focus,rower,2,1
+Demo: cardio focus,stair_climber,4,1
+Demo: cardio focus,dual_cable,2,1
+Demo: cardio focus,squat_rack,1,1
+Demo: cardio focus,bench_station,2,1
+Demo: cardio focus,smith_machine,1,1
+Demo: cardio focus,leg_press,2,1
+Demo: cardio focus,leg_curl_extension,1,1
+Demo: cardio focus,chest_press,1,1
+Demo: cardio focus,pulldown_row,3,1
