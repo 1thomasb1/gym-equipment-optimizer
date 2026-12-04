@@ -1,6 +1,6 @@
 # GymIQ — Gym Equipment Mix Optimizer
 
-**Created and led by Thomas Brito.**
+**By Thomas Brito.**
 
 **How should a gym allocate equipment spending and floor space to serve its members during the busiest part of the day?**
 
